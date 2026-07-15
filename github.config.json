@@ -1,6 +1,6 @@
 {
-  "username": "YOUR_GITHUB_USERNAME",
-  "repository": "YOUR_REPO_NAME",
+  "username": "tjsdud324",
+  "repository": "toybox",
   "description": "Configuration for GitHub deployment. Update these values when using this template.",
   "customization": {
     "siteName": "TOYBOX",
